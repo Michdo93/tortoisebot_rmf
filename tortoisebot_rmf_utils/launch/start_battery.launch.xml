@@ -1,0 +1,9 @@
+<launch>
+
+    <arg name="robot_name" default="robot_X"/>
+
+    <node pkg="tortoisebot_rmf_utils" exec="battery_state.py" name="$(var robot_name)_battery_state_node">
+        <param name="robot_name" value="$(var robot_name)"/>
+    </node>
+
+</launch>

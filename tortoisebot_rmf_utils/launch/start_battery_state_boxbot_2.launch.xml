@@ -1,0 +1,9 @@
+<?xml version='1.0' ?>
+<launch>
+
+    <!-- Start Sim Battery Barista 1-->
+    <include file="$(find-pkg-share tortoisebot_rmf_utils)/launch/start_battery.launch.xml">
+        <arg name="robot_name" value="boxbot_2"/>
+    </include>
+
+</launch>
