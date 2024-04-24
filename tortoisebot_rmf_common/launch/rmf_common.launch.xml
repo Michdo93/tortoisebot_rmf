@@ -3,7 +3,7 @@
 <launch>
   <arg name="use_sim_time" default="false"/>
   <arg name="map_name" default="real_warehouse1"/>
-  <arg name="headless" default="false"/>
+  <arg name="headless" default="true"/>
 
   <!-- Common launch -->
   <include file="$(find-pkg-share tortoisebot_rmf_common)/launch/common.launch.xml">
