@@ -30,7 +30,7 @@
 
   <!-- Visualizer -->
   <group>
-    <include file="$(find-pkg-share tortoisebot_rmf_common)/visualization.launch.xml">
+    <include file="$(find-pkg-share tortoisebot_rmf_common)/launch/visualization.launch.xml">
       <arg name="use_sim_time" value="$(var use_sim_time)"/>
       <arg name="map_name" value="$(var initial_map)"/>
       <arg name="viz_config_file" value ="$(var viz_config_file)"/>
@@ -61,7 +61,7 @@
   </group>
 
   <group if="$(var use_rmf_panel)">
-    <include file="$(find-pkg-share tortoisebot_rmf_common)/dashboard.launch.xml">
+    <include file="$(find-pkg-share tortoisebot_rmf_common)/launch/dashboard.launch.xml">
       <arg name="use_sim_time" value="$(var use_sim_time)"/>
       <arg name="dashboard_config_file" value ="$(var dashboard_config_file)"/>
     </include>
