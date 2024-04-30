@@ -2,15 +2,15 @@
 
 <launch>
   <arg name="use_sim_time" default="false"/>
-  <arg name="map_name" default="real_warehouse1"/>
-  <arg name="headless" default="true"/>
+  <arg name="map_name" default="ramen_restaurant"/>
+  <arg name="headless" default="false"/>
 
   <!-- Common launch -->
   <include file="$(find-pkg-share tortoisebot_rmf_common)/launch/common.launch.xml">
     <arg name="use_sim_time" value="$(var use_sim_time)"/>
-    <arg name="viz_config_file" value ="$(find-pkg-share tortoisebot_rmf_common)/rviz_config/$(var map_name).rviz"/>
-    <arg name="config_file" value="$(find-pkg-share tortoisebot_rmf_common)/rmf_config/$(var map_name).building.yaml"/>
-    <arg name="dashboard_config_file" value="$(find-pkg-share tortoisebot_rmf_common)/dashboard_config/$(var map_name)/dashboard_config.json"/>
+    <arg name="viz_config_file" value ="$(find-pkg-share my_box_bot_rmf)/rviz_config/$(var map_name).rviz"/>
+    <arg name="config_file" value="$(find-pkg-share my_box_bot_rmf)/rmf_config/$(var map_name).building.yaml"/>
+    <arg name="dashboard_config_file" value="$(find-pkg-share my_box_bot_rmf)/dashboard_config/$(var map_name)/dashboard_config.json"/>
     <arg name="headless" value="$(var headless)"/>
     
   </include>

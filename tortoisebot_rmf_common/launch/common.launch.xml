@@ -35,6 +35,16 @@
       <arg name="map_name" value="$(var initial_map)"/>
       <arg name="viz_config_file" value ="$(var viz_config_file)"/>
       <arg name="headless" value="$(var headless)"/>
+
+        <!-- Added paramst to custom lanes vis-->
+        <arg name="path_width" value="0.18"/>
+        <arg name="lane_width" value="0.2"/>
+        <arg name="waypoint_scale" value="1.0"/>
+        <arg name="text_scale" value="1.0"/>
+        <arg name="lane_transparency" value="0.6"/>    
+        <arg name="fleet_state_nose_scale" value="0.5"/>
+
+
     </include>
   </group>
 

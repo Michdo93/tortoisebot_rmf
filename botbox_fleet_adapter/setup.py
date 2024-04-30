@@ -26,6 +26,8 @@ setup(
         'console_scripts': [
         'robot_api_server_basics=botbox_fleet_adapter.robot_api_server_basics:main',
         'robot_api_server=botbox_fleet_adapter.robot_api_server:main',
+        'robot_api_server_boxbot=botbox_fleet_adapter.robot_api_server_boxbot:main',
+        'robot_api_server_boxbot_two=botbox_fleet_adapter.robot_api_server_boxbot_two:main',
         'fleet_adapter=botbox_fleet_adapter.fleet_adapter:main',
         ],
     },

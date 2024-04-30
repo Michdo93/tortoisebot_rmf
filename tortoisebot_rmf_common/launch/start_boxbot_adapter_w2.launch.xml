@@ -1,0 +1,14 @@
+<?xml version='1.0' ?>
+<launch>
+
+    <arg name="config_file_box_bot" default="$(find-pkg-share botbox_fleet_adapter)/config/boxbot_config_v2.yaml" description="Config for the box_bots"/>
+    <arg name="nav_graph_box_bot" default="$(find-pkg-share rmf_trafficeditor_unit)/maps/real_warehouse2/nav_graphs/0.yaml" description="Graf for the box_bots"/>
+
+    <!-- Box Bots Adapter systems-->
+    <node pkg="botbox_fleet_adapter" exec="robot_api_server_boxbot"  output="screen">
+    </node>
+
+    <node pkg="botbox_fleet_adapter" exec="fleet_adapter"  output="screen" args="-c $(var config_file_box_bot) -n $(var nav_graph_box_bot)">
+    </node>
+
+</launch>

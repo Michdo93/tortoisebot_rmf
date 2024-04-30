@@ -369,8 +369,8 @@ def main(argv=None):
     # Init rclpy and adapter
     rclpy.init(args=argv)
 
-    fleet_name = "boxbot"
-    robots_in_fleet_list = ["boxbot_2"]
+    fleet_name = "barista"
+    robots_in_fleet_list = ["barista_1"]
     linear_vel = 0.2
     angular_vel = 0.1
 

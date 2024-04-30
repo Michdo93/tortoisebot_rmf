@@ -6,7 +6,7 @@
   <arg name="map_name" default="real_warehouse1"/>
 
   <group>
-    <let name="fleet_name" value="boxbot"/>
+    <let name="fleet_name" value="barista"/>
     <include file="$(find-pkg-share tortoisebot_rmf_common)/adapter_config/botbox_adapter.launch.xml">
       <arg name="fleet_name" value="$(var fleet_name)"/>
       <arg name="use_sim_time" value="$(var use_sim_time)"/>
