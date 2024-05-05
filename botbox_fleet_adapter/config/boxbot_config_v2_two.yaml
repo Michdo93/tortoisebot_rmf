@@ -39,20 +39,6 @@ rmf_fleet:
 # DeliveryBot CONFIG =================================================================
 
 robots:
-  boxbot_2:
-    robot_config:
-      max_delay: 15.0 # allowed seconds of delay of the current itinerary before it gets interrupted and replanned
-      filter_waypoints: False
-    rmf_config:
-      robot_state_update_frequency: 10.0
-      start:
-        map_name: "L1"
-        waypoint: "charger2"
-        orientation: 0.0
-      charger:
-        waypoint: "charger2"
-
-
   boxbot_3:
     robot_config:
       max_delay: 15.0 # allowed seconds of delay of the current itinerary before it gets interrupted and replanned
@@ -65,6 +51,20 @@ robots:
         orientation: 0.0
       charger:
         waypoint: "pick1"
+
+
+  boxbot_2:
+    robot_config:
+      max_delay: 15.0 # allowed seconds of delay of the current itinerary before it gets interrupted and replanned
+      filter_waypoints: False
+    rmf_config:
+      robot_state_update_frequency: 10.0
+      start:
+        map_name: "L1"
+        waypoint: "charger2"
+        orientation: 0.0
+      charger:
+        waypoint: "charger2"
 
 
 # TRANSFORM CONFIG =============================================================

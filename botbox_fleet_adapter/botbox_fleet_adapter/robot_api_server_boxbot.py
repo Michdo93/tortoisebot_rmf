@@ -370,7 +370,7 @@ def main(argv=None):
     rclpy.init(args=argv)
 
     fleet_name = "boxbot"
-    robots_in_fleet_list = ["boxbot_2"]
+    robots_in_fleet_list = ["boxbot_1"]
     linear_vel = 0.2
     angular_vel = 0.1
 
